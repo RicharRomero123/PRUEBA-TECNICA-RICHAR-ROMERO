@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Random Users App</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="container-header">
+
+            <h1>Random Users App</h1>
+
+            <p>
+                Lista de 10 personas de manera aletoria
+            </p>
+
+            <button id="btnCargar">
+                Obtener Personas
+            </button>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="container">
+
+            <div id="loader" class="loader hidden">
+                Cargando personas...
+            </div>
+
+            <div id="contenedorPersonas" class="cards"></div>
+
+        </section>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+
+</body>
+
+</html>
